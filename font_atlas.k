@@ -1,7 +1,7 @@
 namespace font_atlas;
 
 import std;
-import .internal.core;
+import .internal.font_atlas_core;
 
 struct GlyphAtlas {
     width:  i64 = 128,
@@ -49,7 +49,7 @@ fn pack_glyph(atlas: GlyphAtlas&, gw: i64, gh: i64) -> PackResult {
     let ry = ny;
     atlas.cur_x = nx + gw;
     atlas.cur_y = ny;
-    atlas.row_h = if wrapped { gh } else { core::max_i64(atlas.row_h, gh) };
+    atlas.row_h = if wrapped { gh } else { font_atlas_core::max_i64(atlas.row_h, gh) };
     atlas.packed += 1;
     return PackResult { ok: true, rc: 0, x: rx, y: ry, wrapped: wrapped };
 }
