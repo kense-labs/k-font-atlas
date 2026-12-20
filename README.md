@@ -1,6 +1,6 @@
 # k-font-atlas
 
-K1289 · 字形纹理集 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1289 · 字形纹理集 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 字形纹理图集行架（Shelf）打包分配器，在当前行放不下时换行推进并拒绝超出图集高度的字形。
 
@@ -11,7 +11,7 @@ K1289 · 字形纹理集 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_atlas;`：
 
 ```sh
-k add kense-labs/k-font-atlas --version "^0.1.0"
+k add kense-labs/k-font-atlas --version "^0.1.1"
 k lock
 k audit
 ```
