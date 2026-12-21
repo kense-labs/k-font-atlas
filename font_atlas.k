@@ -20,14 +20,14 @@ struct PackResult {
     wrapped: bool = false,
 }
 
-fn atlas_diagnostic(rc: i64) -> const u8[:] {
+inline fn atlas_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_glyph_or_atlas_size"; }
     if rc == 2 { return "atlas_out_of_space"; }
     return "unknown_error";
 }
 
-fn pack_glyph(atlas: GlyphAtlas&, gw: i64, gh: i64) -> PackResult {
+inline fn pack_glyph(atlas: GlyphAtlas&, gw: i64, gh: i64) -> PackResult {
     if atlas.width <= 0 || atlas.height <= 0 || gw <= 0 || gh <= 0 {
         return PackResult { ok: false, rc: 1, .. };
     }
